@@ -1841,5 +1841,96 @@
     "composition": "Probiotic (strain and strength not specified)",
     "indication": "Probiotic supplementation",
     "source": "User-supplied product details"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "EuLac",
+    "composition": "Prebiotic + probiotic; 5 billion bacteria; strains not specified",
+    "indication": "Probiotic supplementation",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "VEO3",
+    "composition": "Vitamin E 400 + omega-3 500 (units not legible)",
+    "indication": "Nutritional supplementation",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "Venofix",
+    "composition": "Composition not legible",
+    "indication": "Indication not confirmed",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "Cremarine",
+    "composition": "Liquid paraffin + milk of magnesia suspension; strengths not specified",
+    "indication": "Constipation",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "Naza ES Forte",
+    "composition": "Composition not reliably legible",
+    "indication": "Indication not confirmed",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "Anorhine cream",
+    "composition": "Nifedipine 0.3% + lidocaine 1.5%",
+    "indication": "Anal fissure",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "SlimGas Gel",
+    "composition": "Composition and strengths not reliably legible",
+    "indication": "Antacid",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "SlimGas",
+    "composition": "Simethicone 140 mg soft gel capsules",
+    "indication": "Flatulence",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "MyoCatch",
+    "composition": "Composition not reliably legible",
+    "indication": "Muscle cramps",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "Rabitab 20",
+    "composition": "Rabeprazole 20 mg tablets",
+    "indication": "Acid-related disorders",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "Rabitab IT",
+    "composition": "Rabeprazole 20 mg + itopride SR 150 mg",
+    "indication": "Acid-related disorders / prokinetic therapy",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "Gastrosom 40",
+    "composition": "Esomeprazole 40 mg micro pellet capsules",
+    "indication": "Acid-related disorders",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
+  },
+  {
+    "company": "Rhine Biogenics (Rhine Volga)",
+    "product": "BwlKit",
+    "composition": "Bowel preparation kit; ingredients not specified",
+    "indication": "Bowel preparation",
+    "source": "User-supplied Rhine Volga catalogue photograph, 9 December 2026"
   }
 ]
