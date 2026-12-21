@@ -1939,5 +1939,19 @@
     "composition": "25 mg / 50 mg; active ingredient pending pack confirmation (likely tegoprazan)",
     "indication": "Acid suppression; drug class pending composition confirmation",
     "source": "User-supplied brand, strengths and division"
+  },
+  {
+    "company": "Torrent Pharma",
+    "product": "Kabvie 10 / 20",
+    "composition": "Vonoprazan 10 mg / 20 mg",
+    "indication": "Acid-related disorders / GERD",
+    "source": "User-supplied product details"
+  },
+  {
+    "company": "Torrent Pharma",
+    "product": "Kabvie HP Kit",
+    "composition": "Kit ingredients and strengths pending confirmation",
+    "indication": "H. pylori eradication",
+    "source": "User-supplied product details"
   }
 ]
