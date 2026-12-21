@@ -1953,5 +1953,19 @@
     "composition": "Kit ingredients and strengths pending confirmation",
     "indication": "H. pylori eradication",
     "source": "User-supplied product details"
+  },
+  {
+    "company": "Mankind Pharma",
+    "product": "Vonalong 10 / 20",
+    "composition": "Vonoprazan 10 mg / 20 mg",
+    "indication": "Acid-related disorders / GERD",
+    "source": "User-supplied product details"
+  },
+  {
+    "company": "Mankind Pharma",
+    "product": "Vonalong HP Kit",
+    "composition": "Vonoprazan-based kit; other ingredients and strengths pending confirmation",
+    "indication": "H. pylori eradication",
+    "source": "User-supplied product details"
   }
 ]
