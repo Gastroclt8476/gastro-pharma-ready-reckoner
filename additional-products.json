@@ -1967,5 +1967,61 @@
     "composition": "Vonoprazan-based kit; other ingredients and strengths pending confirmation",
     "indication": "H. pylori eradication",
     "source": "User-supplied product details"
+  },
+  {
+    "company": "Zuventus (Gromax)",
+    "product": "Maxiliv",
+    "composition": "Glutathione 600 mg IV/IM injection; 500 mg tablets",
+    "indication": "Glutathione / antioxidant preparation; specific indication not stated in leaflet",
+    "source": "User-supplied Zuventus product leaflets, 24 December 2026"
+  },
+  {
+    "company": "Zuventus (Gromax)",
+    "product": "Lornit",
+    "composition": "L-ornithine L-aspartate (LOLA); infusion, sachet and tablets; strengths not stated",
+    "indication": "Hepatic encephalopathy / hyperammonaemia",
+    "source": "User-supplied Zuventus product leaflets, 24 December 2026"
+  },
+  {
+    "company": "Zuventus (Gromax)",
+    "product": "Florimax",
+    "composition": "Bifidobacteria and lactic acid bacteria 112.5 billion CFU per capsule",
+    "indication": "Probiotic supplementation",
+    "source": "User-supplied Zuventus product leaflets, 24 December 2026"
+  },
+  {
+    "company": "Zuventus (Gromax)",
+    "product": "Ursomax",
+    "composition": "Ursodeoxycholic acid (UDCA) 300 mg tablets; 450 mg prolonged-release tablets",
+    "indication": "Cholestatic liver disorders",
+    "source": "User-supplied Zuventus product leaflets, 24 December 2026"
+  },
+  {
+    "company": "Zuventus (Gromax)",
+    "product": "Zosa-DSR",
+    "composition": "Esomeprazole 40 mg enteric-coated pellets + domperidone 30 mg sustained-release pellets",
+    "indication": "Acid-related disorders / GERD",
+    "source": "User-supplied Zuventus product leaflets, 24 December 2026"
+  },
+  {
+    "company": "Zuventus (Gromax)",
+    "product": "Gutclear",
+    "composition": "Lactitol 10 g/15 mL syrup",
+    "indication": "Constipation",
+    "source": "User-supplied Zuventus product leaflets, 24 December 2026"
+  },
+  {
+    "company": "Zuventus (Gromax)",
+    "product": "Zosa",
+    "composition": "Esomeprazole 40 mg tablets",
+    "indication": "Acid-related disorders / GERD",
+    "source": "User-supplied Zuventus product leaflets, 24 December 2026"
+  },
+  {
+    "company": "Zuventus (Gromax)",
+    "product": "Gutclear-IG",
+    "composition": "Lactitol 10 g + ispaghula husk 3.5 g per 15 g",
+    "indication": "Constipation",
+    "source": "User-supplied Zuventus product leaflets, 24 December 2026"
   }
 ]
